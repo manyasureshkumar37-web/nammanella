@@ -18,7 +18,7 @@ body {
 /* Footer Styles */
 .footer {
     width: 100%;
-    background: #1a73e8;
+    background: #1C1C1C;
     border-top: 2px solid #333;
 }
 
@@ -267,18 +267,8 @@ body {
 
 .social-icon.facebook:hover {
     transform: translateY(-3px) scale(1.1);
-    box-shadow: 0 5px 15px rgba(24, 119, 242, 0.4);
+    box-shadow: 0 5px 15px rgb(14, 61, 181);
     border-color: #1877f2;
-}
-
-.social-icon.twitter {
-    background: linear-gradient(10deg, #000000, #1a1a1a);
-}
-
-.social-icon.twitter:hover {
-    transform: translateY(-3px) scale(1.1);
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
-    border-color: #000000;
 }
 
 .social-icon.instagram {
@@ -295,7 +285,7 @@ body {
 
 .social-icon.instagram:hover {
     transform: translateY(-3px) scale(1.1);
-    box-shadow: 0 5px 15px rgba(225, 48, 108, 0.4);
+    box-shadow: 0 5px 15px rgb(205, 49, 98);
     border-color: #e4405f;
 }
 
@@ -305,7 +295,7 @@ body {
 
 .social-icon.linkedin:hover {
     transform: translateY(-3px) scale(1.1);
-    box-shadow: 0 5px 15px rgba(0, 119, 181, 0.4);
+    box-shadow: 0 5px 15px rgb(11, 88, 196);
     border-color: #0077b5;
 }
 
@@ -315,8 +305,17 @@ body {
 
 .social-icon.youtube:hover {
     transform: translateY(-3px) scale(1.1);
-    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.4);
+    box-shadow: 0 5px 15px red;
     border-color: #ff0000;
+}
+.social-icon.whatsapp {
+    background: #25D366;
+}
+
+.social-icon.whatsapp:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 5px 15px #075E54;
+    border-color: green;
 }
 
 /* Bottom Section */

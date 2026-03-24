@@ -1,4 +1,4 @@
-<script>
+
         // Generate dates for last 7 days
         function generateLast7Days() {
             const editionDates = document.getElementById('editionDates');
@@ -55,4 +55,3 @@
         
         // Initial check
         checkForNewDay();
-    </script>
